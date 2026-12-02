@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-02",
   "productsScraped": 80,
   "totals": {
-    "ok": 18,
-    "failed": 228,
+    "ok": 9,
+    "failed": 237,
     "skipped": 0,
     "linksDiscovered": 0
   },
   "byRetailer": {
     "amazon-au": {
-      "ok": 4,
-      "failed": 48,
-      "kept": 48,
+      "ok": 1,
+      "failed": 51,
+      "kept": 51,
       "skipped": 0
     },
     "the-good-guys": {
@@ -27,9 +27,9 @@
       "skipped": 0
     },
     "jb-hifi": {
-      "ok": 14,
-      "failed": 49,
-      "kept": 49,
+      "ok": 8,
+      "failed": 55,
+      "kept": 55,
       "skipped": 0
     },
     "officeworks": {
