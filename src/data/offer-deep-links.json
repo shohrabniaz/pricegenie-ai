@@ -184,5 +184,17 @@
       "url": "https://www.amazon.com.au/dp/B0B7H3V2V7",
       "discoveredAt": "2026-11-19"
     }
+  },
+  "ipad-air-m3": {
+    "officeworks": {
+      "url": "https://www.officeworks.com.au/shop/officeworks/p/ipad-a16-11-wifi-128gb-silver-ipda16w12s",
+      "discoveredAt": "2026-12-23"
+    }
+  },
+  "apple-watch-series-10": {
+    "officeworks": {
+      "url": "https://www.officeworks.com.au/shop/officeworks/p/apple-watch-s12-gps-46mm-black-al-black-sport-band-m-l-wslga6blb",
+      "discoveredAt": "2026-12-23"
+    }
   }
 }
