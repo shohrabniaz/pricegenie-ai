@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "productsScraped": 80,
   "totals": {
-    "ok": 18,
-    "failed": 228,
+    "ok": 16,
+    "failed": 230,
     "skipped": 0,
     "linksDiscovered": 0
   },
@@ -27,15 +27,15 @@
       "skipped": 0
     },
     "jb-hifi": {
-      "ok": 10,
-      "failed": 53,
-      "kept": 53,
+      "ok": 9,
+      "failed": 54,
+      "kept": 54,
       "skipped": 0
     },
     "officeworks": {
-      "ok": 3,
-      "failed": 27,
-      "kept": 27,
+      "ok": 2,
+      "failed": 28,
+      "kept": 28,
       "skipped": 0
     },
     "kogan": {
