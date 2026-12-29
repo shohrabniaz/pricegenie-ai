@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-29",
   "productsScraped": 80,
   "totals": {
-    "ok": 15,
-    "failed": 231,
+    "ok": 19,
+    "failed": 227,
     "skipped": 0,
     "linksDiscovered": 0
   },
   "byRetailer": {
     "amazon-au": {
-      "ok": 2,
-      "failed": 50,
-      "kept": 50,
+      "ok": 6,
+      "failed": 46,
+      "kept": 46,
       "skipped": 0
     },
     "the-good-guys": {
